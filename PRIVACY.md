@@ -1,6 +1,6 @@
 # Política de privacidad de Polaris GPS
 
-*Última actualización: 25 de noviembre de 2026* · [English below](#privacy-policy-of-polaris-gps)
+*Última actualización: 1 de diciembre de 2026* · [English below](#privacy-policy-of-polaris-gps)
 
 Polaris GPS es una aplicación de escritorio de Mendikat. **No envía datos personales a Mendikat salvo que conectes tu
 cuenta de Mendikat o le envíes un track**, y solo lo necesario para eso. No hay publicidad, telemetría, analítica ni
@@ -47,6 +47,7 @@ IP, la versión de la aplicación (en el encabezado *User-Agent*) y lo que hace 
 |---|---|---|
 | Mapas de fondo | IGN de España, OpenStreetMap, OpenTopoMap, CyclOSM, Esri, IGN de Francia (Géoportail), MTBmap | Las teselas de la zona que ves en el mapa |
 | Altitudes (modelo digital del terreno) | IGN de España (servicios.idee.es) | La zona de los puntos cuya altitud se calcula |
+| Vista 3D (solo cuando la abres o la actualizas) | IGN de España (servicios.idee.es) y, donde este no tiene datos, Terrain Tiles en Amazon Web Services (s3.amazonaws.com); además, el servicio del mapa de fondo elegido | La zona que ves en el mapa |
 | Cálculo de rutas | BRouter (brouter.de) | Los puntos de la ruta que dibujas |
 | Buscar un lugar | Nominatim de OpenStreetMap | El texto que buscas y la zona visible del mapa |
 | Previsión meteorológica sobre el mapa (salvo que la desactives en Archivo › Configuración › Meteorología) | Open-Meteo (open-meteo.com) | La posición del centro del mapa, redondeada a 1 km |
@@ -70,7 +71,7 @@ Si esta política cambia, se publicará aquí con su nueva fecha. Para cualquier
 
 # Privacy policy of Polaris GPS
 
-*Last updated: 25 November 2026*
+*Last updated: 1 December 2026*
 
 Polaris GPS is a desktop application by Mendikat. **It does not send any personal data to Mendikat unless you connect
 your Mendikat account or send it a track**, and then only what that needs. There is no advertising, telemetry,
@@ -117,6 +118,7 @@ Some features connect to public third-party services. These services receive you
 |---|---|---|
 | Background maps | IGN Spain, OpenStreetMap, OpenTopoMap, CyclOSM, Esri, IGN France (Géoportail), MTBmap | The tiles of the area shown on the map |
 | Elevations (digital terrain model) | IGN Spain (servicios.idee.es) | The area of the points whose elevation is computed |
+| 3D view (only when you open or update it) | IGN Spain (servicios.idee.es) and, where it has no data, Terrain Tiles on Amazon Web Services (s3.amazonaws.com); also the service of the background map chosen | The area shown on the map |
 | Route calculation | BRouter (brouter.de) | The points of the route you draw |
 | Place search | OpenStreetMap Nominatim | The text you search for and the area shown on the map |
 | Weather forecast on the map (unless turned off in File › Settings › Weather) | Open-Meteo (open-meteo.com) | The position of the centre of the map, rounded to 1 km |

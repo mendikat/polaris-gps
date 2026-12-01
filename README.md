@@ -4,7 +4,7 @@
 
 Polaris GPS es un editor de tracks y waypoints para Windows, pensado para montaña. Abre tus archivos GPX (y los de Google Earth, Garmin, OziExplorer o CompeGPS/TwoNav), los muestra sobre el mapa del IGN y muchas otras cartografías, y te permite revisarlos, corregirlos, dibujar recorridos nuevos, pasarlos al GPS y compartirlos en Mendikat. Es gratuito.
 
-**Versión actual: 1.2.0** · [Descargar](https://github.com/mendikat/polaris-gps/releases/latest) · Guía completa dentro de la aplicación con **F1**
+**Versión actual: 1.3.0** · [Descargar](https://github.com/mendikat/polaris-gps/releases/latest) · Guía completa dentro de la aplicación con **F1**
 
 ![Track circular con waypoints sobre el mapa topográfico del IGN](images/screen-capture-01.jpg)
 
@@ -23,6 +23,7 @@ _Un track circular por el Parque Nacional de Ordesa con sus waypoints (cimas, fu
 - **Convertir** a GPX archivos KML, KMZ, TCX, PLT, WPT y TRK, uno a uno o por lotes.
 - **Mendikat:** buscar una cumbre del catálogo de [mendikat.net](https://www.mendikat.net), buscar tracks en la zona del mapa (donantes), subir tus tracks a las cumbres por las que pasan y crear cumbres nuevas desde tus waypoints, con tu cuenta de Mendikat o de Google.
 - **Ver el tiempo** previsto en la zona del mapa, por tramos de seis horas y para los próximos días.
+- **Ver en 3D** la zona del mapa, con su cartografía y tus tracks sobre el relieve.
 
 Está en español, català, euskara, français y português, y sigue el modo claro u oscuro de Windows.
 
@@ -37,7 +38,7 @@ _Perfil de elevación: distancia, desnivel, altitudes, tiempo total, en movimien
 3. Si falta el runtime de escritorio de .NET 10, el instalador lo instala (va incluido; no hace falta conexión).
 4. Elige el idioma, acepta la licencia y la carpeta de destino. Se instala para todos los usuarios y pide permisos de administrador.
 
-**Requisitos:** Windows 10 versión 2004 o posterior, o Windows 11, de 64 bits. Internet sólo hace falta para la cartografía en línea, el MDT del IGN, el seguimiento de caminos, las búsquedas de lugares y cumbres, la previsión meteorológica y Mendikat; abrir, editar y guardar archivos funciona sin conexión.
+**Requisitos:** Windows 10 versión 2004 o posterior, o Windows 11, de 64 bits. Internet sólo hace falta para la cartografía en línea, el MDT del IGN, el seguimiento de caminos, las búsquedas de lugares y cumbres, la previsión meteorológica, el relieve de la vista 3D (si no tienes MDT de la zona) y Mendikat; abrir, editar y guardar archivos funciona sin conexión.
 
 **Actualizar:** instala la versión nueva encima; sustituye a la anterior y conserva tu configuración. Al abrir la aplicación se comprueba si hay una nueva y, si la hay, aparece un aviso arriba a la derecha del mapa con **Descargar** (al cerrarlo ya no se avisa de esa versión; se desactiva en _Archivo › Configuración… › General_). También puedes comprobarlo en _Ayuda › Buscar actualizaciones_.
 
@@ -128,6 +129,16 @@ Selecciona un track o ruta y pulsa **Perfil** (o _Ver › Perfil de elevación_)
 - **Barra de estado:** coordenadas del puntero en UTM (`30T 575700 4760048`) y en grados, minutos y segundos (`42º 59' 21,60'' N 2º 04' 17,11'' W`), el datum del archivo y, al detener el puntero, la altitud: la del punto del archivo si tiene (`Alt. 1.234 m (archivo)`), la de tus MDT o la del MDT del IGN (`Alt. 846 m (MDT IGN 5 m)`, sólo España y con conexión).
 - **Medir:** _Ver › Medir distancias_ (**Ctrl+M**) o **↔ Medir**: cada clic añade un punto y la barra de estado muestra la distancia total y la longitud y el rumbo del último tramo. **Retroceso** quita el último punto; **Esc** termina.
 
+### Vista 3D
+
+_Ver › Vista 3D_ (**Ctrl+3**, o el botón **3D**) abre en otra ventana la zona visible del mapa en relieve, con la cartografía elegida, tus mapas visibles, y los tracks, rutas y waypoints con los colores del mapa. Las montañas ocultan lo que queda detrás.
+
+- **Moverse:** arrastra para girar e inclinar, arrastra con el botón derecho (o **Mayús**) para desplazarte y usa la rueda para acercar o alejar. Con el teclado: flechas, **Mayús** + flechas, **+** y **−**, **N** (norte) e **Inicio** (vista inicial). Un clic en la brújula también orienta al norte.
+- **Relieve:** multiplica las alturas de ×1 (real) a ×3.
+- **Actualizar:** la vista no cambia sola. Mueve el mapa a otra zona, o edita los tracks, y pulsa **Actualizar**.
+
+La zona puede medir hasta 50 km de lado; cuanto menor es, más detalle tiene, y las cumbres y crestas salen algo suavizadas. El relieve sale de tus MDT visibles; lo que falte, del IGN (España), y el resto del mundo, de las teselas abiertas [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md), con conexión.
+
 ### Buscar un lugar o unas coordenadas
 
 _Buscar › Buscar un lugar o coordenadas…_ (**Ctrl+F**, también en el clic derecho del mapa) lleva el mapa allí y lo marca con un círculo rojo:
@@ -217,6 +228,7 @@ El modo claro u oscuro sigue al de Windows (_Configuración de Windows › Perso
 | **F2**                    | Cambiar el nombre del track o ruta                                              |
 | **Ctrl+D**                | Modo dibujo                                                                     |
 | **Ctrl+M**                | Medir distancias; **Retroceso** quita el último punto                           |
+| **Ctrl+3**                | Vista 3D de la zona visible                                                     |
 | **Ctrl+F**                | Buscar un lugar o coordenadas                                                   |
 | **Ctrl+Mayús+F**          | Buscar waypoints por nombre                                                     |
 | **Esc**                   | Terminar de dibujar o de medir, descartar lo escrito o cancelar una carga larga |
@@ -273,6 +285,7 @@ Polaris GPS no envía datos de uso a Mendikat ni a nadie, y a Mendikat sólo lo 
 
 - la **cartografía** en línea elegida, para descargar sus mosaicos;
 - el **MDT del IGN**, para la altitud bajo el puntero y _Ajustar altitudes_;
+- la **Vista 3D**, cuando la abres o la actualizas: la cartografía elegida (teselas de la zona), el **MDT del IGN** y, donde este no tiene datos, **Terrain Tiles** (Amazon Web Services); reciben la zona visible del mapa;
 - el servidor de rutas **BRouter**, cuando dibujas con _Seguir caminos_;
 - la búsqueda **Nominatim** de OpenStreetMap, cuando buscas un lugar por su nombre (recibe el nombre escrito y la zona visible del mapa);
 - **Open-Meteo**, para la previsión meteorológica del mapa, si no la desactivas en _Archivo › Configuración… › Meteorología_ (recibe la posición del centro del mapa, redondeada a 1 km);
